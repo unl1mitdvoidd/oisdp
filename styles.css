@@ -1,3 +1,72 @@
-.main-header {
-    color: red;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header-container {
+    background-color: rgb(86, 155, 173);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.header-h1 {
+    font-size: 3rem;
+    padding: 20px;
+}
+
+.add-button {
+    font-size: 1.8rem;
+    background-color: rgb(188, 188, 188);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 5px;
+}
+
+.add-button:hover {
+    background-color: rgb(210, 210, 210);
+}
+
+.add-button:active {
+    background-color: rgb(150, 150, 150);
+}
+
+:modal {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: rgb(169, 169, 169);
+    border: 5px solid rgb(150, 150, 150);
+}
+
+#favDialog {
+    margin: auto;
+    padding: 15px;
+}
+
+#favDialog form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.label-item {
+    display: flex;
+}
+
+.body-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.book-card {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    align-items: center;
 }
